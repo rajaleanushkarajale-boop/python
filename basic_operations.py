@@ -1,0 +1,7 @@
+print("Addition = ",45+25)
+print("Subtraction = ",18-50)
+print("Multiplication = ",12*8)
+print("Division = ",100/4)
+print("Floor division = ",100//4)
+print("Modulas = ",10%3)
+print("Exponentiation = ",5**3)
